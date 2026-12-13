@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "PdfSolverMvc": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "hotReloadEnabled": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:56199;http://localhost:56200"
+    }
+  }
+}

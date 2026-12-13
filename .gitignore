@@ -1,0 +1,29 @@
+# Build & IDE outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+PdfSolverMvc.Tests/PdfSolverMvc.Tests/
+
+# Local secrets & overrides (keep API keys out of Git)
+PdfSolverMvc/appsettings.Development.json
+*.env
+
+# Runtime database, uploads, and generated JSON exports
+*.db
+*.db-shm
+*.db-wal
+PdfSolverMvc/UploadedPdfs/*
+!PdfSolverMvc/UploadedPdfs/.gitkeep
+PdfSolverMvc/PdfPageJsonResponses/
+
+# Large downloaded GGUF weights & llama.cpp binaries (>100 MB; installed on demand via UI)
+PdfSolverMvc/Models/PaddleOCR-VL-1.8-GGUF/
+PdfSolverMvc/Tools/
+
+# Local sample shortcuts / loose root PDFs
+*.lnk
+page_005.pdf
